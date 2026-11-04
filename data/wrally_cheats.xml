@@ -1,0 +1,22 @@
+<mamecheat version="1">
+
+  <cheat desc="Infinite Time">
+    <script state="run">
+      <action>maincpu.pw@FEC1AA=0000</action>
+    </script>
+  </cheat>
+
+  <cheat desc="Invincibility">
+    <comment>Try not to go too far from the track though...as it's possible to crash the game with this cheat enabled if you do as you are seeing scenery that wasn't meant to be</comment>
+    <script state="on">
+      <action>temp0 =maincpu.mb@00A34F</action>
+    </script>
+    <script state="run">
+      <action>maincpu.mb@00A34F=02</action>
+    </script>
+    <script state="off">
+      <action>maincpu.mb@00A34F=temp0 </action>
+    </script>
+  </cheat>
+
+</mamecheat>

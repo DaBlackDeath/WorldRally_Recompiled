@@ -1,0 +1,9 @@
+# Entry points of the World Rally 68000 program that the static analysis cannot find
+# (targets of computed jumps). One hex address per line. tools/gen_recomp.py reads this file;
+# the game appends addresses here when it runs with WRALLY_DISCOVER=1 and meets untranslated code.
+00321a
+004d44
+00646c
+009ed0
+009ffc
+00a344

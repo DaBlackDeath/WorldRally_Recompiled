@@ -1,0 +1,3 @@
+# Branch instructions whose displacement a cheat patches. tools/gen_recomp.py translates them so that the
+# displacement is read from the (patched) program ROM at run time. One hex address per line.
+00a34c   # bcc.w after cmp.w #3,$feebd2 - "Invincibility" writes 02 to 00a34f
